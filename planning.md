@@ -6,4 +6,3 @@ Planning
 Lundi 12h:Cours de musique
 Mercredi 15h:lecture
 vendredi 08h: Programmation
-Jeudi 03h:Cours de maths
